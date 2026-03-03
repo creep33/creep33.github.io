@@ -55,8 +55,8 @@ staticman:
       options:
         format           : # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 reCaptcha:
-  siteKey                :
-  secret                 :
+  siteKey                : "6LeyHH4sAAAAAPCrs2Wapcoj0mwhSyQjbEE90pa9"
+  secret                 : "6LeyHH4sAAAAAEa9bkyeFFJ6yGvKCaEHvjNXl0Bt"
 atom_feed:
   path                   : # blank (default) uses feed.xml
 search                   : # true, false (default)
